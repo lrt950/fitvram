@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fitvram"
+version = "0.1.0"
+description = "Plan VRAM, RAM, and SSD offload for GGUF models on Windows x86_64 NVIDIA PCs, then launch llama.cpp."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["llama.cpp", "gguf", "windows", "nvidia", "offload", "vram"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/ggml-org/llama.cpp"
+Upstream = "https://github.com/ggml-org/llama.cpp"
+
+[project.scripts]
+fitvram = "fitvram.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
