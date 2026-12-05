@@ -19,7 +19,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ggml-org/llama.cpp"
+Homepage = "https://github.com/lrt950/fitvram"
 Upstream = "https://github.com/ggml-org/llama.cpp"
 
 [project.scripts]

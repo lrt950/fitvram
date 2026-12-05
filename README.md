@@ -50,7 +50,7 @@ fitvram 做四件事：
 在 PowerShell 里：
 
 ```powershell
-git clone <这个仓库的地址> fitvram
+git clone https://github.com/lrt950/fitvram.git fitvram
 cd fitvram
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup.ps1
 ```
